@@ -1,0 +1,4 @@
+# This file contains the Python packages required to run the OODA Agent example.
+
+# Pydantic is used for data validation and settings management using Python type annotations.
+pydantic>=2.0
